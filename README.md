@@ -1,8 +1,9 @@
 # Release Intelligence Platform
 
-This project is build usign agentic coding:
-agentic IDE: CODEX
-model: GPT 5.5
+- This project is build usign agentic coding:
+- Agentic IDE: CODEX
+- Model: GPT 5.5
+- Live site link: https://2abc5845.pr-release-intelligence-platform.pages.dev/
 
 About the project:
 This project is a mvp for real world problem release team faces.
